@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+ex00/bin/
+ex00/etc/
+ex00/include/
+ex00/lib/
+ex00/lib64/
+ex00/lib64
+ex00/share/
+ex00/pyvenv.cfg
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
